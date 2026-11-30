@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Товар — Phone Store</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="catalog.html" class="logo">📱 Phone Store</a>
+    <nav>
+      <a href="catalog.html">Каталог</a>
+      <a href="profile.html">Профиль</a>
+      <a href="admin.html" id="admin-link" hidden>Админка</a>
+      <button id="logout-btn" class="btn btn-ghost">Выйти</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Кнопка назад -->
+    <a href="catalog.html" class="btn btn-ghost" style="margin-bottom: 20px; display: inline-flex;">← Назад в каталог</a>
+
+    <div id="product-details" class="product-details-card" hidden>
+      <!-- Сюда JS вставит данные -->
+    </div>
+
+    <p id="error" class="error" hidden></p>
+    <p id="loading" class="muted">Загрузка данных о товаре...</p>
+  </main>
+
+  <script type="module" src="js/product.js"></script>
+</body>
+</html>

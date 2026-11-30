@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Админка — Phone Store</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="profile.html" class="logo">📱 Phone Store</a>
+    <nav>
+      <a href="catalog.html">Каталог</a>
+      <a href="profile.html">Профиль</a>
+      <a href="admin.html" class="active">Админка</a>
+      <button id="logout-btn" class="btn btn-ghost">Выйти</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Добавить товар</h1>
+
+    <form id="product-form" class="card form-grid" novalidate>
+      <label>Бренд <input name="brand" required placeholder="Apple" /></label>
+      <label>Модель <input name="model" required placeholder="iPhone 15" /></label>
+      <label class="span-2">Название <input name="title" required placeholder="iPhone 15 Pro Max 256GB" /></label>
+      <label class="span-2">Описание <textarea name="description" required rows="3"></textarea></label>
+
+      <label>Цена (₽) <input name="price" type="number" min="0" step="1" required /></label>
+      <label>Количество <input name="quantity" type="number" min="0" step="1" required /></label>
+      <label>Память
+        <select name="storage" required>
+          <option value="">—</option>
+          <option>64GB</option><option>128GB</option><option>256GB</option>
+          <option>512GB</option><option>1TB</option>
+        </select>
+      </label>
+      <label>Цвет <input name="color" required placeholder="Titanium Black" /></label>
+
+      <h3 class="span-2">Характеристики</h3>
+      <label>Экран <input name="screen" placeholder='6.7" OLED 120Hz' /></label>
+      <label>Камера <input name="camera" placeholder="48MP + 12MP + 12MP" /></label>
+      <label>Батарея <input name="battery" placeholder="4400 mAh" /></label>
+      <label>ОС <input name="os" placeholder="iOS 17" /></label>
+      <label>CPU <input name="cpu" placeholder="A17 Pro" /></label>
+      <label>RAM <input name="ram" placeholder="8 GB" /></label>
+
+      <div class="span-2">
+        <button type="submit" class="btn btn-primary">Создать товар</button>
+        <p id="error" class="error" hidden></p>
+        <p id="success" class="success" hidden></p>
+      </div>
+    </form>
+
+    <p class="muted small">⚠️ На бэкенде этот эндпоинт пока не защищён — форма доступна любому, у кого есть ссылка.</p>
+  </main>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

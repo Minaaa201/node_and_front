@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вход — Phone Store</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="auth-page">
+  <div class="auth-card">
+    <h1 class="logo">📱 Phone Store</h1>
+    <h2>Вход в аккаунт</h2>
+
+    <form id="login-form" novalidate>
+      <label>
+        Email
+        <input type="email" name="email" required autocomplete="email" placeholder="you@example.com" />
+      </label>
+
+      <label>
+        Пароль
+        <input type="password" name="password" required autocomplete="current-password" placeholder="••••••" />
+      </label>
+
+      <button type="submit" class="btn btn-primary">Войти</button>
+      <p id="error" class="error" hidden></p>
+    </form>
+
+    <p class="muted">
+      Нет аккаунта? <a href="register.html">Зарегистрироваться</a>
+    </p>
+  </div>
+
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

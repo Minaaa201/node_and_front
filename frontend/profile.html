@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Профиль — Phone Store</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="profile.html" class="logo">📱 Phone Store</a>
+    <nav>
+      <a href="catalog.html">Каталог</a>
+      <a href="profile.html">Профиль</a>
+      <a href="admin.html" id="admin-link" hidden>Админка</a>
+      <button id="logout-btn" class="btn btn-ghost">Выйти</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card profile-card">
+      <div class="avatar">
+        <img id="user-avatar" alt="avatar" />
+      </div>
+      <div class="profile-info">
+        <h2 id="user-name">Загрузка...</h2>
+        <p id="user-email" class="muted"></p>
+        <p>Роль: <span id="user-role" class="badge"></span></p>
+      </div>
+    </section>
+
+    <p id="error" class="error" hidden></p>
+  </main>
+
+  <script type="module" src="js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Регистрация — Phone Store</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="auth-page">
+  <div class="auth-card">
+    <h1 class="logo">📱 Phone Store</h1>
+    <h2>Создать аккаунт</h2>
+
+    <form id="register-form" novalidate>
+      <div class="row">
+        <label>
+          Имя
+          <input type="text" name="firstName" required placeholder="Иван" />
+        </label>
+        <label>
+          Фамилия
+          <input type="text" name="lastName" required placeholder="Иванов" />
+        </label>
+      </div>
+
+      <label>
+        Email
+        <input type="email" name="email" required autocomplete="email" placeholder="you@example.com" />
+      </label>
+
+      <label>
+        Пароль
+        <input type="password" name="password" required minlength="6" autocomplete="new-password" placeholder="минимум 6 символов" />
+      </label>
+
+      <label>
+        Аватар (URL, необязательно)
+        <input type="url" name="avatar" placeholder="https://..." />
+      </label>
+
+      <button type="submit" class="btn btn-primary">Зарегистрироваться</button>
+      <p id="error" class="error" hidden></p>
+    </form>
+
+    <p class="muted">
+      Уже есть аккаунт? <a href="index.html">Войти</a>
+    </p>
+  </div>
+
+  <script type="module" src="js/register.js"></script>
+</body>
+</html>

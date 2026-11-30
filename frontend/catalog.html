@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог — Phone Store</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="catalog.html" class="logo">📱 Phone Store</a>
+    <nav>
+      <a href="catalog.html" class="active">Каталог</a>
+      <a href="profile.html">Профиль</a>
+      <a href="admin.html" id="admin-link" hidden>Админка</a>
+      <button id="logout-btn" class="btn btn-ghost">Выйти</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="catalog-header">
+      <h1>Все смартфоны</h1>
+      <p id="products-count" class="muted">Загрузка...</p>
+    </div>
+
+    <div id="products-grid" class="products-grid">
+      <!-- Сюда будут рендериться карточки -->
+    </div>
+
+    <p id="error" class="error" hidden></p>
+    <p id="empty-state" class="muted" hidden>Товаров пока нет. Добавьте их в админке!</p>
+  </main>
+
+  <script type="module" src="js/catalog.js"></script>
+</body>
+</html>
