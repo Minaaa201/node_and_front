@@ -17,7 +17,8 @@ class ProductController {
     }
   }
 
-  async getAllProducts(req, res) {
+  // 👇 Вот тут убираем стрелку '=>' и пишем просто как метод класса
+  async getAll(req, res) {
     try {
       const products = await Product.find();
       res.status(200).json(products);
@@ -26,8 +27,5 @@ class ProductController {
     }
   }
 }
-
-
-
 
 export default new ProductController();

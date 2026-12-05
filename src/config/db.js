@@ -1,12 +1,12 @@
 import mongoose from "mongoose";
 
-export default async function connectDB(params) {
-  try {
-    await mongoose.connect("mongodb://localhost:27017/phoneStore");
 
-    console.log("Успешное подключение к БД");
+export default async () => {
+  try {
+    await mongoose.connect("mongodb://localhost:27017/phones");
+    console.log("MongoDB успешно подключен");
   } catch (err) {
-    console.log("Ошибка при подключении к БД: " + err);
-    process.exit(1)
+    console.log("Ошибка при подключении к MongoDB", err.message);
+    process.exit(1);
   }
-}
+};

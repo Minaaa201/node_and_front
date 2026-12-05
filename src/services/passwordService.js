@@ -7,8 +7,9 @@ class PasswordService {
     return bcrypt.hash(password, SALT_ROUNDS);
   }
 
-  async comparePassword(password, hash) {
-    return bcrypt.compare(password, hash);
+  async comparePassword(password , hashPassword) {
+    return bcrypt.compare(password, hashPassword)
   }
 }
-export default new PasswordService()
+
+export default new PasswordService();
